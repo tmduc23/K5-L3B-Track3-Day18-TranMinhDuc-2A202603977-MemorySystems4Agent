@@ -4,7 +4,7 @@
 
 - Họ và tên: Trần Minh Đức
 - MSSV: 2A202603977
-- Link repo và commit code đã chạy: [điền link repo] · commit `[điền hash sau khi commit/push]`
+- Link repo và commit code đã chạy: https://github.com/tmduc23/K5-L3B-Track3-Day18-TranMinhDuc-2A202603977-MemorySystems4Agent · commit `aa39009` (code + log trong `lab/results/`)
 - Môi trường: Windows 11, Python 3.12.10, venv `.venv` chỉ cài bộ offline (`pytest 8.4.2`, `python-dotenv 1.0.1`, `tabulate 0.9.0`).
 
 ```powershell
@@ -145,7 +145,7 @@ Tự đánh giá phần bắt buộc (điểm cuối cùng do TA quyết định
 | C7 | 10/10 | |
 | C8 | 10/10 | |
 | C9 | 5/5 | |
-| C10 | 10/10 | cần điền link repo/commit trước khi nộp |
+| C10 | 10/10 | |
 | **Tổng** | **100/100** | |
 
 ## AI, tài liệu tham khảo và khó khăn
