@@ -1,0 +1,16 @@
+﻿Offline benchmark · compact threshold=600 tokens, keep=4 messages
+
+## Standard benchmark (10 conversation · 101 lượt · 14 câu recall)
+
+| Agent    | Agent tokens only   | Prompt tokens processed   | Cross-session recall   | Response quality   | Memory growth (bytes)   | Compactions   |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline | 2266                | 9969                      | 0.00                   | 2.00               | 0                       | 0             |
+| Advanced | 2308                | 20925                     | 1.00                   | 5.00               | 500                     | 0             |
+
+## Long-Context Stress benchmark (1 conversation · 16 lượt · 3 câu recall)
+
+| Agent    | Agent tokens only   | Prompt tokens processed   | Cross-session recall   | Response quality   | Memory growth (bytes)   | Compactions   |
+|----------|---------------------|---------------------------|------------------------|--------------------|-------------------------|---------------|
+| Baseline | 2540                | 20989                     | 0.00                   | 2.00               | 0                       | 0             |
+| Advanced | 2576                | 8570                      | 1.00                   | 5.00               | 350                     | 7             |
+
